@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use or reference SHAPE, please cite it as below."
+type: generic
+title: "SHAPE: Structure for Highlighting Applied Professional Expertise"
+abstract: >
+  SHAPE is a five-part structure for turning a person's expertise into one clear
+  statement, short enough to remember and specific enough to refer. A person writes
+  their Specialty (where they are deep; one area makes them T-shaped, two make them
+  Pi-shaped, and Pi-shaped people lead with the bridge between the two), their
+  Horizontal (the breadth that connects depth to outcomes), their Applied proof (one
+  story built as preparation plus delivery, so the fast delivery is explained by the
+  preparation) and their Promise (what they solve for the reader). The fifth part,
+  Expression, is the output: a one-liner and a two-liner. The framework includes six
+  tips, a five-question SHAPE Check, three fictional worked examples, and credit for
+  the T-shaped and Pi-shaped terms it builds on. It is the companion to the PACE
+  Declaration: SHAPE shows where a person is deep, PACE shows how they work. Version
+  0.1.0 has been worked through on fictional examples and built into a free online
+  builder; it has not yet been tested with real users.
+authors:
+  - family-names: "Shatny"
+    given-names: "Michael"
+    orcid: "https://orcid.org/0009-0006-2011-3258"
+    affiliation: "Semantic Intent"
+version: 0.1.0
+date-released: 2026-12-13
+license: CC-BY-4.0
+repository-code: "https://github.com/semanticintent/shape-framework"
+url: "https://shape.semanticintent.dev"
+keywords:
+  - SHAPE
+  - T-shaped skills
+  - Pi-shaped skills
+  - personal statement
+  - career development
+  - hiring
+  - professional expertise
+  - semantic-intent
+references:
+  - type: software
+    title: "PACE: Pattern for Agentic Conversational Experience"
+    authors:
+      - family-names: "Shatny"
+        given-names: "Michael"
+    doi: "10.5281/zenodo.18048902"

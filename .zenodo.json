@@ -1,0 +1,21 @@
+{
+  "title": "SHAPE: Structure for Highlighting Applied Professional Expertise",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "<p>SHAPE is a five-part structure for turning a person's expertise into one clear statement, short enough to remember and specific enough to refer.</p><p>A person writes their <strong>Specialty</strong> (where they are deep; one area makes them T-shaped, two make them Pi-shaped, and Pi-shaped people lead with the bridge between the two), their <strong>Horizontal</strong> (the breadth that connects depth to outcomes), their <strong>Applied proof</strong> (one story built as preparation plus delivery, so the fast delivery is explained by the preparation) and their <strong>Promise</strong> (what they solve for the reader). The fifth part, <strong>Expression</strong>, is the output: a one-liner and a two-liner.</p><p>The framework includes six tips, a five-question SHAPE Check, three fictional worked examples, and credit for the T-shaped and Pi-shaped terms it builds on. It is the companion to the PACE Declaration: SHAPE shows where a person is deep, PACE shows how they work.</p><p>Version 0.1.0 has been worked through on fictional examples and built into a free online builder at https://shape.semanticintent.dev. It has not yet been tested with real users.</p>",
+  "creators": [
+    {
+      "name": "Shatny, Michael",
+      "affiliation": "Semantic Intent",
+      "orcid": "0009-0006-2011-3258"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "0.1.0",
+  "keywords": ["SHAPE", "T-shaped skills", "Pi-shaped skills", "personal statement", "career development", "hiring", "professional expertise", "semantic-intent"],
+  "related_identifiers": [
+    { "identifier": "10.5281/zenodo.18048902", "relation": "references", "scheme": "doi" },
+    { "identifier": "https://shape.semanticintent.dev", "relation": "isSupplementedBy", "scheme": "url" }
+  ]
+}
