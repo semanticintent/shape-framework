@@ -1,5 +1,7 @@
 # SHAPE
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163430.svg)](https://doi.org/10.5281/zenodo.25163430)
+
 **Structure for Highlighting Applied Professional Expertise**
 
 > Deep where it matters. Broad where it connects.
@@ -36,7 +38,9 @@ v0.1.0, the first formal release. Worked through on fictional examples; not yet 
 
 ## Cite
 
-See [CITATION.cff](CITATION.cff). The DOI is added once the first release is archived on Zenodo.
+Shatny, M. (2026). *SHAPE: Structure for Highlighting Applied Professional Expertise* (Version 0.1.0). Zenodo. https://doi.org/10.5281/zenodo.25163430
+
+The DOI above always resolves to the latest version. See also [CITATION.cff](CITATION.cff).
 
 ## Licence
 
